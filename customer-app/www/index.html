@@ -622,25 +622,7 @@
                 return `
                     <div onclick="openOrderModal('${skin.id}')" class="group cursor-pointer bg-esportsCard rounded-2xl border border-esportsBorder hover:border-amber-400/60 overflow-hidden transition-all active:scale-[0.98] flex flex-col justify-between">
                         <div class="relative h-28 bg-gradient-to-br ${bgGrad} p-3 flex flex-col justify-between overflow-hidden">
-                            <div class="relative z-10 flex items-center justify-between gap-1">
-                                <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider text-white ${tierCls}">
-                                    ${skin.tier || 'Skin'}
-                                </span>
-                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold backdrop-blur-md ${isAvailable ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' : 'bg-rose-500/20 text-rose-300 border border-rose-500/30'}">
-                                    ${isAvailable ? `Stock: ${stockCount}` : 'Sold Out'}
-                                </span>
-                            </div>
-                            <div class="absolute right-2 bottom-1 opacity-15 group-hover:scale-110 transition-transform pointer-events-none">
-                                <i data-lucide="${skin.icon || 'sparkles'}" class="w-16 h-16 text-white"></i>
-                            </div>
-
-                            <div class="relative z-10">
-                                <p class="text-[11px] font-semibold text-slate-200 leading-none drop-shadow">${skin.hero || ''}</p>
-                                <h3 class="text-sm font-extrabold text-white truncate mt-0.5 drop-shadow">${skin.skin || ''}</h3>
-                            </div>
-                        </div>
-
-                        <div class="p-3 flex items-center justify-between gap-2">
+                          <div class="p-3 flex items-center justify-between gap-2">
                             <div>
                                 <p class="text-[10px] text-slate-400">${skin.role || 'MLBB'}</p>
                                 <p class="text-sm font-extrabold text-amber-400">${priceVal} Ks</p>
